@@ -85,3 +85,14 @@ See [docs/limitations.md](docs/limitations.md) for the detailed limitations regi
 - [Yahoo Finance](https://finance.yahoo.com/) — daily adjusted-price data accessed through [yfinance](https://github.com/ranaroussi/yfinance).
 - [S&P 500 ticker snapshot](https://github.com/zyhe16/top-us-stock-tickers) — current listed-security universe source.
 - Benjamini, Y. and Hochberg, Y. (1995). *Controlling the False Discovery Rate: A Practical and Powerful Approach to Multiple Testing*. Journal of the Royal Statistical Society: Series B, 57(1), 289–300.
+
+
+## Research note and figure catalog
+
+- [Alpha Discovery research note](docs/alpha_research_note.md) — research question, methodology, statistical audit, null result, limitations and reproduction.
+- [Research figure catalog](docs/figure_catalog.md) — describes the generated baseline figures and explains which requested comparisons are not supported by the recorded evidence.
+- Baseline PNGs are stored in `figures/`. The catalog distinguishes descriptive training-scan visualizations from confirmatory OOS evidence.
+
+## License
+
+No license has been applied to this repository. Unless a license is added, the repository remains all rights reserved by default; public availability does not itself grant permission to reuse the code.
